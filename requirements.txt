@@ -1,0 +1,7 @@
+numpy
+matplotlib
+pytest
+fastapi
+uvicorn
+scikit-learn
+psutil
